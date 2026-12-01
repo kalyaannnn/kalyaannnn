@@ -26,7 +26,6 @@ High-performance vector database in Rust with SIMD-optimized distance kernels an
 ## Tools
 Python · PyTorch · JAX · Rust · NumPy · LaTeX
 
-## Links
-- Website: https://kalyaannnn.github.io  
+## Links 
 - GitHub: https://github.com/kalyaannnn  
 - Email: kmr9800@nyu.edu
